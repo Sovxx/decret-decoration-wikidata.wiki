@@ -3,7 +3,7 @@
 |NOR|Date du décret|Nature|Statut de l'import|Date de l'import|
 |------|------|------|------|------|
 |PREX9310082D|13/07/1993|long|||
-|PREX9310861D|31/12/1993|long|**bug au bout de 100**|2021|
+|PREX9310861D|31/12/1993|long|ok|2022|
 |PREX9410579D|01/04/1994|long|ok|2021|
 |PREX9411369D|13/07/1994|long|ok|2021|
 |PRER2112796D|13/07/2021|long|ok|2021|
