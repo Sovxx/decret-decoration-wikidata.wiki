@@ -21,6 +21,8 @@
 |PRER2130553D|31/12/2021|court, covid|ok|2022|
 |PRER2208581D|23/03/2022|JO Pékin 2022|ok|2022|
 
+|PRER2216135D|13/07/2022|dignités|ok|2022|
+
 ## Ordre national du mérite
 
 2015 à faire :
