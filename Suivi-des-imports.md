@@ -96,7 +96,7 @@ NOR|Date du décret|Statut de l'import|Date de l'import|
 |08 mars 2018|MICA1803056A|||
 |25 septembre 2017|MICA1722274A|||
 |23 mars 2017|MCCA1705191A|||
-|13 septembre 2016|MCCA1623619A|||
+|13 septembre 2016|MCCA1623619A|bug issue 22||
 |10 février 2016|MCCA1604297A|ok|2022|
 |17 juillet 2015|MCCA1516060A|ok|2022|
 |13 février 2015|MCCA1501340A|ok|2022|
