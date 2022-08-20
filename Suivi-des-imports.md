@@ -94,7 +94,7 @@ NOR|Date du décret|Statut de l'import|Date de l'import|
 |12 mars 2019|MICA1903512A|||
 |31 août 2018|MICA1822092A|||
 |08 mars 2018|MICA1803056A|||
-|25 septembre 2017|MICA1722274A|||
+|25 septembre 2017|MICA1722274A|bug partiellement (issue 23)||
 |23 mars 2017|MCCA1705191A|bug issue 23||
 |13 septembre 2016|MCCA1623619A|bug issue 22||
 |10 février 2016|MCCA1604297A|ok|2022|
