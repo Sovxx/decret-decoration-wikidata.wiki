@@ -87,7 +87,7 @@ NOR|Date du décret|Statut de l'import|Date de l'import|
 |------|------|------|------|
 |15 avril 2022|MICA2211342A|ok|2022|
 |29 octobre 2021|MICA2135499A|ok|2022|
-|12 mai 2021|MICA2113502A|||
+|12 mai 2021|MICA2113502A|bug partiellement||
 |18 décembre 2020|MICA2035059A|||
 |29 juin 2020|MICA2016616A|||
 |16 septembre 2019|?|||
