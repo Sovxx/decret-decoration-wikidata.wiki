@@ -89,7 +89,7 @@ NOR|Date du décret|Statut de l'import|Date de l'import|
 |29 octobre 2021|MICA2135499A|ok|2022|
 |12 mai 2021|MICA2113502A|bug partiellement||
 |18 décembre 2020|MICA2035059A|||
-|29 juin 2020|MICA2016616A|||
+|29 juin 2020|MICA2016616A|bug||
 |16 septembre 2019|?|||
 |12 mars 2019|MICA1903512A|bug partiellement (issue 23)||
 |31 août 2018|MICA1822092A|bug partiellement (issue 23)||
@@ -101,7 +101,7 @@ NOR|Date du décret|Statut de l'import|Date de l'import|
 |17 juillet 2015|MCCA1516060A|ok|2022|
 |13 février 2015|MCCA1501340A|ok|2022|
 |9 juillet 2014|MCCA1416313A|bug issue 21||
-|16 janvier 2014|MCCA1402164A|||
+|16 janvier 2014|MCCA1402164A|bug issue 21||
 |09 juillet 2013|MCCA1318292A|||
 |17 janvier 2013|MCCA1302183A|||
 |24 septembre 2012|MCCA1234954A|||
