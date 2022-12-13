@@ -80,6 +80,7 @@ PREX1510569D txt 5 court
 |PRER2203734D|20/06/2022|dignités|ok|2022|
 |PRER2203735D|20/06/2022|très court|ok|2022|
 |PRER2203736D|20/06/2022|très court|ok|2022|
+|PRER2221960D|23/11/2022|long|ok|2022|
 
 ## Arts et Lettres
 
