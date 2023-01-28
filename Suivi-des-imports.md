@@ -32,7 +32,7 @@
 |PRER2229703D|29/12/2022|moyen|||
 |PRER2229709D|29/12/2022|court|||
 |PRER2229711D|29/12/2022|court|||
-|PRER2229710D|29/12/2022|long|||
+|PRER2229710D|29/12/2022|long|ok|2023|
 |PRER2229707D|29/12/2022|court|||
 
 ## Ordre national du mérite
