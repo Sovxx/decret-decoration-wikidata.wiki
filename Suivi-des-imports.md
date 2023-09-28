@@ -116,6 +116,9 @@
 |PRER2221960D|23/11/2022|long|ok|2022|
 |PRER2221961D|23/11/2022|dignités|ok|2022|
 |PRER2221962D|23/11/2022|très court|ok|2022|
+|PRER2302233D|02/06/2023|dignités|||
+|PRER2302232D|02/06/2023|long|||
+|PRER2302234D|02/06/2023|très court|||
 
 
 ## Arts et Lettres
