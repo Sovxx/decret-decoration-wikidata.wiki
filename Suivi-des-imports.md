@@ -41,7 +41,7 @@
 |MICA2317708D|13/07/2023|très court|ok|2023|
 |PRER2312786D|13/07/2023|court|ok|2023|
 |PRER2312785D|13/07/2023|dignités|ok|2023|
-|PRER2326407D|29/12/2023|long|fait par Framawiki|ok|2023|
+|PRER2326407D|29/12/2023|long|ok, fait par Framawiki|2023|
 
 ## Ordre national du mérite
 
