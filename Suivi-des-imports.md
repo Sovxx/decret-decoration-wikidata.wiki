@@ -129,6 +129,7 @@
 
 NOR|Date du décret|Statut de l'import|Date de l'import|
 |------|------|------|------|
+|02 novembre 2023|MICA2329394A|ok|2024|
 |25 mai 2023|MICA2308110A|ok|2023|
 |17 octobre 2022|MICA2228073A|ok|2023|
 |15 avril 2022|MICA2211342A|ok|2022|
