@@ -42,6 +42,11 @@
 |PRER2312786D|13/07/2023|court|ok|2023|
 |PRER2312785D|13/07/2023|dignités|ok|2023|
 |PRER2326407D|29/12/2023|long|ok, fait par Framawiki|2023|
+|PRER2412665D|03/07/2024|dignités|ok|2024|
+|PRER2412660D|03/07/2024|Borne|ok|2024|
+|PRER2412662D|03/07/2024|commandeurs|ok|2024|
+|PRER2412669D|03/07/2024||||
+|PRER2412666D|03/07/2024||||
 
 ## Ordre national du mérite
 
