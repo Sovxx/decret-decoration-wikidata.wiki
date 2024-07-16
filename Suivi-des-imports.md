@@ -45,8 +45,8 @@
 |PRER2412665D|03/07/2024|dignités|ok|2024|
 |PRER2412660D|03/07/2024|Borne|ok|2024|
 |PRER2412662D|03/07/2024|commandeurs|ok|2024|
-|PRER2412669D|03/07/2024||||
-|PRER2412666D|03/07/2024||||
+|PRER2412669D|03/07/2024|long|ok|2024|
+|PRER2412666D|03/07/2024|court|ok|2024|
 
 ## Ordre national du mérite
 
@@ -146,6 +146,7 @@
 
 NOR|Date du décret|Statut de l'import|Date de l'import|
 |------|------|------|------|
+|12 avril 2024|MICA2411074A|||
 |02 novembre 2023|MICA2329394A|ok|2024|
 |25 mai 2023|MICA2308110A|ok|2023|
 |17 octobre 2022|MICA2228073A|ok|2023|
