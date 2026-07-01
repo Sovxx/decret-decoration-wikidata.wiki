@@ -60,7 +60,7 @@
 |PRER2530163D|31/12/2025|court|||
 |PRER2530165D|31/12/2025|commandeurs|ok|2026|
 |PRER2530172D|31/12/2025|court|||
-|PRER2530171D|31/12/2025|long|||
+|PRER2530171D|31/12/2025|long|ok|2026|
 |PRER2530168D|31/12/2025|court|||
 
 ## Ordre national du mérite
